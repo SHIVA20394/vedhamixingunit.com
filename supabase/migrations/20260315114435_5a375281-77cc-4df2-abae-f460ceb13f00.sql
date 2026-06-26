@@ -1,0 +1,1 @@
+ALTER TABLE public.photos ADD COLUMN raw_image_url TEXT;

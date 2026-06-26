@@ -1,0 +1,1 @@
+CREATE POLICY "Anyone can update photos" ON public.photos FOR UPDATE USING (true) WITH CHECK (true);
